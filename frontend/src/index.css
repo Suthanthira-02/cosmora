@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+@layer components {
+  .h-display { @apply font-display font-extrabold uppercase tracking-tight; }
+  .btn-dark { @apply inline-flex items-center justify-center gap-2 bg-ink text-white px-6 py-3 text-xs font-bold uppercase tracking-[0.15em] hover:bg-neutral-700 transition disabled:opacity-40; }
+  .btn-line { @apply inline-flex items-center justify-center gap-2 border border-ink text-ink px-6 py-3 text-xs font-bold uppercase tracking-[0.15em] hover:bg-ink hover:text-white transition; }
+  .field { @apply w-full border border-neutral-300 px-3.5 py-2.5 text-sm focus:outline-none focus:border-ink bg-white; }
+  .label { @apply block text-[11px] font-semibold uppercase tracking-wider text-neutral-500 mb-1; }
+}
+@keyframes slideIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.fade-in { animation: slideIn .35s ease both; }

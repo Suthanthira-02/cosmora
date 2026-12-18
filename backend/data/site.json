@@ -1,0 +1,486 @@
+{
+ "brand": "COSMORA",
+ "scrapedOn": "2026-12-17",
+ "categories": [
+  {
+   "key": "tech",
+   "label": "Tech",
+   "to": "/tech",
+   "subs": [
+    "Power Banks",
+    "Wireless Chargers",
+    "Cables",
+    "Watch Bands",
+    "Phone Charms",
+    "Phone Cases"
+   ]
+  },
+  {
+   "key": "bags-wallets",
+   "label": "Bags & Wallets",
+   "to": "/bags-wallets",
+   "subs": [
+    "Backpacks",
+    "Crossbody Bags",
+    "Messenger Bags",
+    "Tote Bags",
+    "Duffle Bags",
+    "Laptop Sleeves",
+    "Wallets"
+   ]
+  },
+  {
+   "key": "work-essentials",
+   "label": "Work Essentials",
+   "to": "/work-essentials",
+   "subs": [
+    "Tech Organisers",
+    "Desk Mats",
+    "Stands"
+   ]
+  }
+ ],
+ "nav": {
+  "top": [
+   {
+    "label": "TECH",
+    "to": "/tech",
+    "dopath": "/cp?f=cid~1000"
+   },
+   {
+    "label": "BAGS & WALLETS",
+    "to": "/bags-wallets",
+    "dopath": "/bags/cp?f=cid~1200"
+   },
+   {
+    "label": "WORK ESSENTIALS",
+    "to": "/work-essentials",
+    "dopath": "/home-office/cp?f=cid~1700"
+   },
+   {
+    "label": "GIFTING",
+    "to": "/gifting",
+    "dopath": "/campaign"
+   },
+   {
+    "label": "COLLECTIONS",
+    "to": "/collections",
+    "dopath": "/cp?f=cid~8000"
+   },
+   {
+    "label": "SHOP BY APPLE",
+    "to": "/shop-by-apple",
+    "dopath": "/cp?f=cid~shop-by-apple"
+   },
+   {
+    "label": "NEW ARRIVALS",
+    "to": "/new-arrivals",
+    "dopath": "/lp?f=cid~7777&s=sort~newest"
+   }
+  ],
+  "gifts": {
+   "By Occasions": [
+    "Valentines Day",
+    "Christmas",
+    "Secret Santa",
+    "New Year",
+    "Propose Day",
+    "Doctors Day"
+   ],
+   "Gifts By Price": [
+    "Gifts under 500",
+    "Gifts under 1000",
+    "Gifts under 1500",
+    "Gifts under 2000",
+    "Gifts under 3000",
+    "Gifts under 4000",
+    "Gifts under 5000"
+   ],
+   "By Relationships": [
+    "Men",
+    "Her",
+    "Boyfriend",
+    "Girlfriend",
+    "Sister",
+    "Brother"
+   ],
+   "By Persona": [
+    "Anime Lover",
+    "Coffee Lover",
+    "Car Lover",
+    "Cricket Lover",
+    "iPhone Users"
+   ]
+  },
+  "footer": {
+   "Know Us": [
+    [
+     "About Cosmora",
+     "/about-us"
+    ],
+    [
+     "Corporate Gifting",
+     "/corporate-gifting"
+    ],
+    [
+     "Find a Store",
+     "/stores"
+    ],
+    [
+     "Blog",
+     "/blog"
+    ],
+    [
+     "News",
+     "/news"
+    ]
+   ],
+   "Help Desk": [
+    [
+     "Contact Us",
+     "/contact-us"
+    ],
+    [
+     "FAQs",
+     "/faqs"
+    ],
+    [
+     "Terms Of Use",
+     "/terms-of-use"
+    ],
+    [
+     "Warranty Policy",
+     "/warranty-policy"
+    ],
+    [
+     "Privacy & Security Policy",
+     "/privacy-and-security-policy"
+    ]
+   ]
+  },
+  "social": [
+   "Instagram",
+   "Facebook",
+   "YouTube",
+   "Twitter",
+   "Pinterest",
+   "LinkedIn"
+  ]
+ },
+ "categoryTiles": [
+  {
+   "label": "Power Banks",
+   "category": "Tech",
+   "count": 3,
+   "to": "/tech?sub=Power+Banks",
+   "image": "https://images.dailyobjects.com/marche/product-images/1809/loop-qi2-certified-magsafe-compatible-aluminium-power-bank-10000-mah-blue-images/Blue-DailyObjects-Loop-MagSafe-Qi2-Battery-Pack-10000-vw.png?tr=cm-pad_resize,v-3,w-500"
+  },
+  {
+   "label": "Wireless Chargers",
+   "category": "Tech",
+   "count": 5,
+   "to": "/tech?sub=Wireless+Chargers",
+   "image": "https://images.dailyobjects.com/marche/product-images/1809/node-2-in-1-wireless-charging-ecosystem-1-images/Node-2-in-1-Wireless-Charging-Dock-Lamp-Charging-Disk.png?tr=cm-pad_resize,v-3,w-500"
+  },
+  {
+   "label": "Cables",
+   "category": "Tech",
+   "count": 1,
+   "to": "/tech?sub=Cables",
+   "image": "https://images.dailyobjects.com/marche/product-images/1809/surge-140w-kevlar-core-twin-port-type-c-charging-cable-images/SURGE-140W-Kevlar-Core-Twin-Port-Type-C-Charging-Cables.png?tr=cm-pad_resize,v-3,w-500"
+  },
+  {
+   "label": "Watch Bands",
+   "category": "Tech",
+   "count": 13,
+   "to": "/tech?sub=Watch+Bands",
+   "image": "https://images.dailyobjects.com/marche/product-images/1801/natural-link-steel-apple-watch-band-38-40-41mm-images/Natural-Lithe-Steel-Apple-Watch-Band-2n.png?tr=cm-pad_resize,v-3,w-500"
+  },
+  {
+   "label": "Phone Charms",
+   "category": "Tech",
+   "count": 2,
+   "to": "/tech?sub=Phone+Charms",
+   "image": "https://images.dailyobjects.com/marche/product-images/1207/puft-bouquet-charm-images/Puft-Bouquet-Charm.png?tr=cm-pad_resize,v-3,w-500"
+  },
+  {
+   "label": "Backpacks",
+   "category": "Bags & Wallets",
+   "count": 6,
+   "to": "/bags-wallets?sub=Backpacks",
+   "image": "https://images.dailyobjects.com/marche/product-images/1201/pivot-taiga-backpack-sand-images/Pivot-Taiga-Backpack-Sand-vw.png?tr=cm-pad_resize,v-3,w-500"
+  },
+  {
+   "label": "Crossbody Bags",
+   "category": "Bags & Wallets",
+   "count": 5,
+   "to": "/bags-wallets?sub=Crossbody+Bags",
+   "image": "https://images.dailyobjects.com/marche/product-images/1811/pivot-crossbody-sand-images/Pivot-Crossbody-Sand.png?tr=cm-pad_resize,v-3,w-500"
+  },
+  {
+   "label": "Messenger Bags",
+   "category": "Bags & Wallets",
+   "count": 2,
+   "to": "/bags-wallets?sub=Messenger+Bags",
+   "image": "https://images.dailyobjects.com/marche/product-images/1202/pivot-ambit-messenger-coral-images/Pivot-Ambit-Messenger-Coral.png?tr=cm-pad_resize,v-3,w-500"
+  },
+  {
+   "label": "Tote Bags",
+   "category": "Bags & Wallets",
+   "count": 2,
+   "to": "/bags-wallets?sub=Tote+Bags",
+   "image": "https://images.dailyobjects.com/marche/product-images/1204/scarlet-wing-city-tote-images/Scarlet-Wing-City-Tote.png?tr=cm-pad_resize,v-3,w-500"
+  },
+  {
+   "label": "Duffle Bags",
+   "category": "Bags & Wallets",
+   "count": 1,
+   "to": "/bags-wallets?sub=Duffle+Bags",
+   "image": "https://images.dailyobjects.com/marche/product-images/1205/pivot-duffle-coral-images/Pivot-Duffle-Coral-vw.png?tr=cm-pad_resize,v-3,w-500"
+  },
+  {
+   "label": "Laptop Sleeves",
+   "category": "Bags & Wallets",
+   "count": 3,
+   "to": "/bags-wallets?sub=Laptop+Sleeves",
+   "image": "https://images.dailyobjects.com/marche/product-images/1103/space-blue-stria-laptop-sleeve-medium-images/Space-Blue-Stria-Laptop-Sleeve-Medium-vw.png?tr=cm-pad_resize,v-3,w-500"
+  },
+  {
+   "label": "Wallets",
+   "category": "Bags & Wallets",
+   "count": 1,
+   "to": "/bags-wallets?sub=Wallets",
+   "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+   "label": "Tech Organisers",
+   "category": "Work Essentials",
+   "count": 5,
+   "to": "/work-essentials?sub=Tech+Organisers",
+   "image": "https://images.dailyobjects.com/marche/product-images/1703/blue-ripstop-vault-tech-organiser-medium-images/Blue-Ripstop-Aegis-Tech-Organiser-Medium.png?tr=cm-pad_resize,v-3,w-500"
+  },
+  {
+   "label": "Desk Mats",
+   "category": "Work Essentials",
+   "count": 4,
+   "to": "/work-essentials?sub=Desk+Mats",
+   "image": "https://images.dailyobjects.com/marche/product-images/1702/morph-foldable-deskmat-with-laptop-stand-images/Morph-Desk-Mat.png?tr=cm-pad_resize,v-3,w-500"
+  },
+  {
+   "label": "Stands",
+   "category": "Work Essentials",
+   "count": 1,
+   "to": "/work-essentials?sub=Stands",
+   "image": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=800&q=80"
+  }
+ ],
+ "collections": [
+  {
+   "name": "Pivot",
+   "slug": "pivot",
+   "count": 9,
+   "image": "https://images.dailyobjects.com/marche/product-images/1811/pivot-crossbody-sand-images/Pivot-Crossbody-Sand.png?tr=cm-pad_resize,v-3,w-500",
+   "trending": true,
+   "from": 1949
+  },
+  {
+   "name": "Ellipse",
+   "slug": "ellipse",
+   "count": 6,
+   "image": "https://images.dailyobjects.com/marche/product-images/1801/indigo-ellipse-leather-apple-watchband-42-44-45-46-49mm-images/Indigo-Ellipse-Leather-Apple-Watchband-2.png?tr=cm-pad_resize,v-3,w-500",
+   "trending": true,
+   "from": 2999
+  },
+  {
+   "name": "Loop",
+   "slug": "loop",
+   "count": 3,
+   "image": "https://images.dailyobjects.com/marche/product-images/1809/loop-qi2-certified-magsafe-compatible-aluminium-power-bank-10000-mah-blue-images/Blue-DailyObjects-Loop-MagSafe-Qi2-Battery-Pack-10000-vw.png?tr=cm-pad_resize,v-3,w-500",
+   "trending": true,
+   "from": 4449
+  },
+  {
+   "name": "SURGE",
+   "slug": "surge",
+   "count": 3,
+   "image": "https://images.dailyobjects.com/marche/product-images/1809/surge-140w-kevlar-core-twin-port-type-c-charging-cable-images/SURGE-140W-Kevlar-Core-Twin-Port-Type-C-Charging-Cables.png?tr=cm-pad_resize,v-3,w-500",
+   "trending": true,
+   "from": 1999
+  },
+  {
+   "name": "Track",
+   "slug": "track",
+   "count": 2,
+   "image": "https://images.dailyobjects.com/marche/product-images/1801/new-coral-track-nylon-apple-watchband-38-40-41mm-images/New-Coral-Track-Nylon-Apple-WatchBand-1.png?tr=cm-pad_resize,v-3,w-500",
+   "trending": true,
+   "from": 2499
+  },
+  {
+   "name": "Turf",
+   "slug": "turf",
+   "count": 2,
+   "image": "https://images.dailyobjects.com/marche/product-images/1702/turf-vegan-leather-desk-mat-tan-images/Turf-Vegan-Leather-Desk-Mat-Tan.png?tr=cm-pad_resize,v-3,w-500",
+   "trending": true,
+   "from": 899
+  },
+  {
+   "name": "Node",
+   "slug": "node",
+   "count": 1,
+   "image": "https://images.dailyobjects.com/marche/product-images/1809/node-2-in-1-wireless-charging-ecosystem-1-images/Node-2-in-1-Wireless-Charging-Dock-Lamp-Charging-Disk.png?tr=cm-pad_resize,v-3,w-500",
+   "trending": true,
+   "from": 9497
+  },
+  {
+   "name": "Park",
+   "slug": "park",
+   "count": 1,
+   "image": "https://images.dailyobjects.com/marche/product-images/1703/electric-blue-park-tech-kit-images/Electric-Blue-park-tech-kit-vw.png?tr=cm-pad_resize,v-3,w-500",
+   "trending": true,
+   "from": 2999
+  },
+  {
+   "name": "Cosmora Originals",
+   "slug": "cosmora-originals",
+   "count": 8,
+   "image": "https://images.unsplash.com/photo-1603302576837-37561b2e2302?auto=format&fit=crop&w=800&q=80",
+   "trending": false,
+   "from": 899
+  },
+  {
+   "name": "Link Steel",
+   "slug": "link-steel",
+   "count": 4,
+   "image": "https://images.dailyobjects.com/marche/product-images/1801/natural-link-steel-apple-watch-band-38-40-41mm-images/Natural-Lithe-Steel-Apple-Watch-Band-2n.png?tr=cm-pad_resize,v-3,w-500",
+   "trending": false,
+   "from": 7999
+  },
+  {
+   "name": "Organiser Kits",
+   "slug": "organiser-kits",
+   "count": 3,
+   "image": "https://images.dailyobjects.com/marche/product-images/1703/blue-ripstop-vault-tech-organiser-medium-images/Blue-Ripstop-Aegis-Tech-Organiser-Medium.png?tr=cm-pad_resize,v-3,w-500",
+   "trending": false,
+   "from": 1999
+  },
+  {
+   "name": "Puft",
+   "slug": "puft",
+   "count": 2,
+   "image": "https://images.dailyobjects.com/marche/product-images/1207/puft-bouquet-charm-images/Puft-Bouquet-Charm.png?tr=cm-pad_resize,v-3,w-500",
+   "trending": false,
+   "from": 899
+  },
+  {
+   "name": "Wing",
+   "slug": "wing",
+   "count": 2,
+   "image": "https://images.dailyobjects.com/marche/product-images/1203/black-wing-crossbody-images/Black-Wing-Crossbody-vw.png?tr=cm-pad_resize,v-3,w-500",
+   "trending": false,
+   "from": 1599
+  },
+  {
+   "name": "9 to 9",
+   "slug": "9-to-9",
+   "count": 1,
+   "image": "https://images.dailyobjects.com/marche/product-images/1201/all-navy-9-to-9-backpack-images/All-Navy-9-to-9-Backpack.png?tr=cm-pad_resize,v-3,w-500",
+   "trending": false,
+   "from": 2999
+  },
+  {
+   "name": "Field",
+   "slug": "field",
+   "count": 1,
+   "image": "https://images.dailyobjects.com/marche/product-images/1201/mint-green-field-backpack-images/Mint-Green-Field-Backpack-vw.png?tr=cm-pad_resize,v-3,w-500",
+   "trending": false,
+   "from": 3499
+  },
+  {
+   "name": "Loft",
+   "slug": "loft",
+   "count": 1,
+   "image": "https://images.dailyobjects.com/marche/product-images/1809/mandarin-loft-charging-station-65w-images/Mandarin-Loft-Charging-station-65w.png?tr=cm-pad_resize,v-3,w-500",
+   "trending": false,
+   "from": 4999
+  },
+  {
+   "name": "March",
+   "slug": "march",
+   "count": 1,
+   "image": "https://images.dailyobjects.com/marche/product-images/1203/mint-green-march-crossbody-bag-large-images/Mint-Green-March-Crossbody-Bag-Larrge.png?tr=cm-pad_resize,v-3,w-500",
+   "trending": false,
+   "from": 1999
+  },
+  {
+   "name": "Morph",
+   "slug": "morph",
+   "count": 1,
+   "image": "https://images.dailyobjects.com/marche/product-images/1702/morph-foldable-deskmat-with-laptop-stand-images/Morph-Desk-Mat.png?tr=cm-pad_resize,v-3,w-500",
+   "trending": false,
+   "from": 2299
+  },
+  {
+   "name": "Pedal",
+   "slug": "pedal",
+   "count": 1,
+   "image": "https://images.dailyobjects.com/marche/product-images/1201/all-beige-pedal-daypack-images/All-Beige-Pedals-Daypacks.png?tr=cm-pad_resize,v-3,w-500",
+   "trending": false,
+   "from": 1799
+  },
+  {
+   "name": "SnapOn",
+   "slug": "snapon",
+   "count": 1,
+   "image": "https://images.dailyobjects.com/marche/product-images/1103/dailyobjects-space-blue-mustard-snapon-envelope-sleeve-for-macbook-pro-35-56cm-14-inch-images/DailyObjects-Space-Blue-Mustard-SnapOn-Envelope-Sleeve-For-Macbook-Pro-14.png?tr=cm-pad_resize,v-3,w-500",
+   "trending": false,
+   "from": 1599
+  },
+  {
+   "name": "Stria",
+   "slug": "stria",
+   "count": 1,
+   "image": "https://images.dailyobjects.com/marche/product-images/1103/space-blue-stria-laptop-sleeve-medium-images/Space-Blue-Stria-Laptop-Sleeve-Medium-vw.png?tr=cm-pad_resize,v-3,w-500",
+   "trending": false,
+   "from": 1499
+  }
+ ],
+ "artists": [
+  {
+   "name": "Studio Monsoon",
+   "style": "Watercolour florals",
+   "slug": "studio-monsoon",
+   "image": "https://images.dailyobjects.com/marche/product-images/1204/scarlet-wing-city-tote-images/Scarlet-Wing-City-Tote.png?tr=cm-pad_resize,v-3,w-500"
+  },
+  {
+   "name": "Atelier Nila",
+   "style": "Bold geometry",
+   "slug": "atelier-nila",
+   "image": "https://images.dailyobjects.com/marche/product-images/1207/puft-bouquet-charm-images/Puft-Bouquet-Charm.png?tr=cm-pad_resize,v-3,w-500"
+  },
+  {
+   "name": "Paper Kite Co.",
+   "style": "Playful illustration",
+   "slug": "paper-kite-co",
+   "image": "https://images.dailyobjects.com/marche/product-images/1207/puft-heart-to-heart-charm-images/Puft-Heart-to-Heart-Charm.png?tr=cm-pad_resize,v-3,w-500"
+  },
+  {
+   "name": "Ink & Ochre",
+   "style": "Earthy line-art",
+   "slug": "ink-and-ochre",
+   "image": "https://images.dailyobjects.com/marche/product-images/1811/pivot-crossbody-sand-images/Pivot-Crossbody-Sand.png?tr=cm-pad_resize,v-3,w-500"
+  },
+  {
+   "name": "Tidepool Studio",
+   "style": "Ocean gradients",
+   "slug": "tidepool-studio",
+   "image": "https://images.dailyobjects.com/marche/product-images/1103/space-blue-stria-laptop-sleeve-medium-images/Space-Blue-Stria-Laptop-Sleeve-Medium-vw.png?tr=cm-pad_resize,v-3,w-500"
+  },
+  {
+   "name": "Lantern Works",
+   "style": "Night-city prints",
+   "slug": "lantern-works",
+   "image": "https://images.dailyobjects.com/marche/product-images/1203/black-wing-crossbody-images/Black-Wing-Crossbody-vw.png?tr=cm-pad_resize,v-3,w-500"
+  }
+ ],
+ "artistsArePlaceholders": true
+}

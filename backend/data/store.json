@@ -1,0 +1,34 @@
+{
+ "users": [],
+ "orders": [
+  {
+   "id": "CSM-504636",
+   "userId": null,
+   "date": "2026-12-18T06:13:26.327Z",
+   "status": "Confirmed",
+   "paymentMethod": "UPI",
+   "total": 2499,
+   "customer": {
+    "name": "SUTHANTHIRA",
+    "email": "suthanthiraainr@gmail.com",
+    "phone": "9384436966",
+    "address": "31, North street"
+   },
+   "address": "31, North street",
+   "items": [
+    {
+     "_id": "NEW-CORL-TRCK-NYLN-AP-WATCHBND-38",
+     "name": "New Coral Track Nylon Apple Watch Band (38/40/41mm)",
+     "image": "https://images.dailyobjects.com/marche/product-images/1801/new-coral-track-nylon-apple-watchband-38-40-41mm-images/New-Coral-Track-Nylon-Apple-WatchBand-1.png?tr=cm-pad_resize,v-3,w-500",
+     "price": 2499,
+     "qty": 1,
+     "color": "Coral"
+    }
+   ]
+  }
+ ],
+ "enquiries": [],
+ "subscribers": [
+  "suthanthiraainr@gmail.com"
+ ]
+}
