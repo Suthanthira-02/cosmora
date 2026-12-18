@@ -1,6 +1,6 @@
-// REST client with an offline localStorage fallback so account/checkout also work
+﻿// REST client with an offline localStorage fallback so account/checkout also work
 // when only the frontend is running (demo mode).
-const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000';
+const API_URL = import.meta.env.VITE_API_URL || (import.meta.env.DEV ? 'http://localhost:5000' : '');
 export const getToken = () => { try { return localStorage.getItem('cosmora_token') || ''; } catch { return ''; } };
 export const setToken = (t) => { try { t ? localStorage.setItem('cosmora_token', t) : localStorage.removeItem('cosmora_token'); } catch {} };
 
@@ -45,7 +45,7 @@ function local(method, path, body) {
   throw new Error('Offline');
 }
 
-export async function api(method, path, body) {
+export async function api(method, path, body) { if (!API_URL) return local(method, path, body); /* no backend */
   try {
     const res = await fetch(API_URL + path, {
       method,
@@ -62,3 +62,4 @@ export async function api(method, path, body) {
 }
 export const get = (p) => api('GET', p);
 export { API_URL };
+
